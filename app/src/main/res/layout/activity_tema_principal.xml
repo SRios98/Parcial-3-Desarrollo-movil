@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:id="@+id/logoCine"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:src="@drawable/cinecolombia1"
+            android:layout_gravity="center"
+            android:contentDescription="Logo CineColombia"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/tvTituloTema"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tema Principal"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#0033A0"
+            android:layout_gravity="center"
+            android:paddingBottom="25dp" />
+
+        <TextView
+            android:id="@+id/tvDescripcionTema"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Descubre la esencia de Cine Colombia: calidad en imagen, sonido y servicio para ofrecer la mejor experiencia cinematográfica del país. Aquí encontrarás información clave sobre nuestros servicios, salas, comida, innovaciones, promociones y todo lo que nos hace líderes en entretenimiento."
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="6dp"
+            android:paddingBottom="25dp" />
+
+        <ImageView
+            android:id="@+id/logoSala"
+            android:layout_width="300dp"
+            android:layout_height="160dp"
+            android:src="@drawable/sala_cinecolombia"
+            android:scaleType="fitCenter"
+            android:contentDescription="Sala Cine Colombia"
+            android:layout_gravity="center"
+            android:layout_marginBottom="35dp" />
+
+        <Button
+            android:id="@+id/btnVolverMenu"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Volver al Menú"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#0033A0"
+            android:elevation="6dp"
+            android:padding="12dp" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:id="@+id/logoCine"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:src="@drawable/cinecolombia1"
+            android:layout_gravity="center"
+            android:contentDescription="Logo CineColombia"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/tvTituloMisionVision"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Misión, Visión y Principios"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#0033A0"
+            android:layout_gravity="center"
+            android:paddingBottom="25dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#FFFFFF"
+            android:elevation="6dp"
+            android:clipToOutline="true"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:id="@+id/tvVisionTitulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Visión"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#0033A0"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvVisionTexto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ser continuamente reconocidos como la empresa de entretenimiento más importante de Colombia y una de las mejores en servicio y tecnología en Latinoamérica."
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="6dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#FFFFFF"
+            android:elevation="6dp"
+            android:clipToOutline="true"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:id="@+id/tvMisionTitulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Misión"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#0033A0"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvMisionTexto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Brindar diversión y entretenimiento sanos, mediante la distribución y exhibición de películas y la prestación de servicios complementarios, obteniendo una rentabilidad adecuada que permita mantener un ambiente de desarrollo favorable y continuo para nuestros trabajadores, resultados para los accionistas y de impacto en el mejoramiento de las comunidades donde operamos."
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="6dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#FFFFFF"
+            android:elevation="6dp"
+            android:clipToOutline="true"
+            android:layout_marginBottom="30dp">
+
+            <TextView
+                android:id="@+id/tvPrincipiosTitulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Principios"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#0033A0"
+                android:paddingBottom="15dp" />
+
+            <TextView
+                android:text="HONESTIDAD"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#0033A0"
+                android:paddingBottom="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:text="Manejo cuidadoso de los recursos, insumos y materiales bajo nuestra responsabilidad. Rectitud en todas las actitudes y comportamientos frente a mí mismo y a los demás. Compromiso real y sincero de trabajo y efectividad."
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:paddingBottom="18dp"
+                android:lineSpacingExtra="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:text="RESPETO"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#0033A0"
+                android:paddingBottom="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:text="Respeto a sí mismo y hacia los demás respecto de las diferencias de concepto, forma de ser y pensar, buscando entendimiento, tolerancia y aceptación."
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:paddingBottom="18dp"
+                android:lineSpacingExtra="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:text="AGREGAR VALOR A CLIENTES, ACCIONISTAS Y EMPLEADOS"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#0033A0"
+                android:paddingBottom="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:text="La acción debe tener como fin adicionar beneficios a por lo menos uno de los actores fundamentales de nuestro negocio."
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:paddingBottom="18dp"
+                android:lineSpacingExtra="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:text="PRESTAR UN SERVICIO EXCELENTE AL CLIENTE"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#0033A0"
+                android:paddingBottom="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:text="Debemos destacarnos por la amabilidad, agilidad, trato personalizado, información precisa, oportuna y veraz con nuestros clientes."
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:paddingBottom="18dp"
+                android:lineSpacingExtra="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:text="ACATAMIENTO A LAS LEYES"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#0033A0"
+                android:paddingBottom="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:text="Debemos cumplir en forma estricta tanto las normas internas como las leyes y obligaciones legales y sociales."
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:paddingBottom="18dp"
+                android:lineSpacingExtra="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- JUSTICIA -->
+            <TextView
+                android:text="JUSTICIA"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#0033A0"
+                android:paddingBottom="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:text="Todos los procesos de análisis, evaluación y decisión estarán basados en la equidad con todos los involucrados."
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:paddingBottom="10dp"
+                android:lineSpacingExtra="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnVolverMenu"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Volver al Menú"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#0033A0"
+            android:elevation="6dp"
+            android:padding="12dp" />
+
+    </LinearLayout>
+
+</ScrollView>

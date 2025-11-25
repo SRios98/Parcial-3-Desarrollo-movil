@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/txtTituloGaleria"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Galería de Productos"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#0033A0"
+            android:layout_gravity="center"
+            android:paddingBottom="20dp"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="3"
+            android:alignmentMode="alignMargins"
+            android:rowOrderPreserved="false"
+            android:padding="10dp"
+            android:columnOrderPreserved="false">
+
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:background="#F1F1F1"
+                android:layout_margin="8dp"
+                android:elevation="4dp"
+                android:gravity="center"
+                android:layout_columnSpan="1"
+                android:layout_row="0">
+
+                <ImageView
+                    android:id="@+id/imgBoleta2D"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:src="@drawable/boleta2d"
+                    android:scaleType="centerCrop" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Boleta 2D"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#0033A0"
+                    android:paddingTop="6dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="$13.500"
+                    android:textSize="16sp"
+                    android:textColor="#000000"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:background="#F1F1F1"
+                android:layout_margin="8dp"
+                android:elevation="4dp"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/imgBoleta3D"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/boleta3d" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Boleta 3D"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#0033A0"
+                    android:paddingTop="6dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="$19.500"
+                    android:textSize="16sp"
+                    android:textColor="#000000"/>
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:background="#F1F1F1"
+                android:layout_margin="8dp"
+                android:elevation="4dp"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/imgComboPro"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:src="@drawable/combopro"
+                    android:scaleType="centerCrop"/>
+
+                <TextView
+                    android:text="Combo Pro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#0033A0"
+                    android:paddingTop="6dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="$35.000"
+                    android:textSize="16sp"
+                    android:textColor="#000000"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:background="#F1F1F1"
+                android:elevation="4dp"
+                android:layout_margin="8dp"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/imgComboPro2"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:src="@drawable/combopro2"
+                    android:scaleType="centerCrop"/>
+
+                <TextView
+                    android:text="Combo Pro (2)"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#0033A0"
+                    android:paddingTop="6dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="$55.000"
+                    android:textSize="16sp"
+                    android:textColor="#000000"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:background="#F1F1F1"
+                android:layout_margin="8dp"
+                android:elevation="4dp"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/imgFanatico"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:src="@drawable/combofanatico"
+                    android:scaleType="centerCrop"/>
+
+                <TextView
+                    android:text="Combo Fanático"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#0033A0"
+                    android:paddingTop="6dp"/>
+
+                <TextView
+                    android:text="$25.000"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textColor="#000000"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:background="#F1F1F1"
+                android:layout_margin="8dp"
+                android:elevation="4dp"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/imgCinecombito"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:src="@drawable/cinecombito"
+                    android:scaleType="centerCrop"/>
+
+                <TextView
+                    android:text="Cinecombito"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#0033A0"
+                    android:paddingTop="6dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="$19.000"
+                    android:textSize="16sp"
+                    android:textColor="#000000"/>
+            </LinearLayout>
+
+        </GridLayout>
+
+        <Button
+            android:id="@+id/btnVolverMenu"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Volver al Menú"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#0033A0"
+            android:elevation="6dp"
+            android:padding="12dp" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/txtTituloVideo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Video Promocional"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#0033A0"
+        android:layout_gravity="center"
+        android:paddingBottom="20dp" />
+
+    <TextView
+        android:id="@+id/txtDescripcionVideo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Video promocional de Cine Colombia.\n Haz clic para ver el video."
+        android:textSize="16sp"
+        android:textColor="#555555"
+        android:gravity="center"
+        android:paddingBottom="25dp" />
+
+    <ImageView
+        android:id="@+id/imgVideo"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_marginBottom="40dp"
+        android:src="@drawable/play"
+        android:scaleType="centerCrop"
+        android:background="#D9D9D9"
+        android:contentDescription="Imagen del video" />
+
+    <Button
+        android:id="@+id/btnVolverMenu"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Volver al Menú"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#0033A0"
+        android:elevation="6dp"
+        android:padding="12dp" />
+
+</LinearLayout>

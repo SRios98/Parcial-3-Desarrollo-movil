@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="Menú Principal"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#0033A0"
+            android:layout_marginBottom="40dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+
+        <Button
+            android:id="@+id/btnTemaPrincipal"
+            android:text="Tema Principal"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0033A0"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:elevation="6dp" />
+
+        <Button
+            android:id="@+id/btnMisionVision"
+            android:text="Misión, Visión y Actividad de la Empresa"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0033A0"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:elevation="6dp" />
+
+        <Button
+            android:id="@+id/btnQuienesSomos"
+            android:text="¿Quiénes Somos?"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0033A0"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:elevation="6dp" />
+
+        <Button
+            android:id="@+id/btnGaleria"
+            android:text="Galería de Productos y Ofertas"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0033A0"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:elevation="6dp" />
+
+        <Button
+            android:id="@+id/btnVideoPromo"
+            android:text="Video Promocional"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0033A0"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:elevation="6dp" />
+
+        <Button
+            android:id="@+id/btnContactanos"
+            android:text="Contáctanos"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0033A0"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:elevation="6dp" />
+
+        <Button
+            android:id="@+id/btnRedesSociales"
+            android:text="Ventana de Redes Sociales"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0033A0"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:elevation="6dp" />
+
+        <Button
+            android:id="@+id/btnSimulacion"
+            android:text="Cálculo de la Simulación de un Producto"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0033A0"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:elevation="6dp" />
+
+        <Button
+            android:id="@+id/btnCerrarSesion"
+            android:text="Cerrar Sesión"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#B00020"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:elevation="6dp" />
+
+    </LinearLayout>
+
+</ScrollView>

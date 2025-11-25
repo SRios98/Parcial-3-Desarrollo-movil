@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/txtTituloContacto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Contáctanos"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#0033A0"
+            android:layout_gravity="center"
+            android:paddingBottom="25dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Información Corporativa"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#0033A0"
+            android:paddingBottom="10dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Razón Social: Cine Colombia S.A.S"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NIT: 890.900.076-0"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/txtServicioCliente"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Servicio al Cliente:\nhttps://www.cinecolombia.com/contactanos-pqrs\nsugerencias@cinecolombia.com"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:id="@+id/txtTelefonoOficina"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Teléfono Oficina Central: (601) 756-9898"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/txtDireccionCentral"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dirección: Carrera 13 No. 38 – 85, Teusaquillo"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ciudad: Bogotá, Colombia"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:id="@+id/txtSIC"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Superintendencia de Industria y Comercio (SIC):\nwww.sic.gov.co"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:paddingBottom="20dp" />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Medios de Contacto"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#0033A0"
+            android:paddingBottom="15dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:background="#F2F2F2"
+            android:layout_marginBottom="16dp"
+            android:paddingHorizontal="16dp">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/gmail"
+                android:contentDescription="Correo" />
+
+            <TextView
+                android:id="@+id/txtCorreo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="contacto@cinecolombia.com"
+                android:textSize="18sp"
+                android:textColor="#333333"
+                android:paddingLeft="15dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:background="#F2F2F2"
+            android:layout_marginBottom="16dp"
+            android:paddingHorizontal="16dp">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/linea_fija"
+                android:contentDescription="Teléfono" />
+
+            <TextView
+                android:id="@+id/txtTelefono"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Línea Nacional: 01 8000 112 112"
+                android:textSize="18sp"
+                android:textColor="#333333"
+                android:paddingLeft="15dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:background="#F2F2F2"
+            android:layout_marginBottom="16dp"
+            android:paddingHorizontal="16dp">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/direccion"
+                android:contentDescription="Ubicación" />
+
+            <TextView
+                android:id="@+id/txtDireccion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cra. 7 # 71 - 52, Bogotá"
+                android:textSize="18sp"
+                android:textColor="#333333"
+                android:paddingLeft="15dp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnVolverMenu"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Volver al Menú"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#0033A0"
+            android:elevation="6dp"
+            android:padding="12dp" />
+
+    </LinearLayout>
+</ScrollView>
